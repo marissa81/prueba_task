@@ -39,6 +39,15 @@ class GestorTareas:
         for tarea in self.tareas:
             print(tarea.mostrar_info())
 
+    # Dentro de class GestorTareas en taskflow.py
+def eliminar_tarea(self, titulo):
+    for tarea in self.tareas:
+        if tarea.titulo == titulo:
+            self.tareas.remove(tarea)
+            return True
+    return False
+
+
 
 # Ejemplo de uso
 if __name__ == "__main__":
